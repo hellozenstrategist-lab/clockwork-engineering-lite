@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "gates": [
+    {"name": "scope", "dual_control": false},
+    {"name": "reachability", "dual_control": false},
+    {"name": "proof", "dual_control": true},
+    {"name": "falsification", "dual_control": true},
+    {"name": "impact", "dual_control": true},
+    {"name": "release", "dual_control": true}
+  ]
+}

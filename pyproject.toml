@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clockwork-engineering-lite"
+version = "0.1.0"
+description = "A local, evidence-gated workflow clock for repeatable engineering and research loops"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Clockwork Engineering Lite contributors" }]
+keywords = ["workflow", "evidence", "audit", "sqlite", "automation"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.scripts]
+clockwork-lite = "clockwork_lite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
